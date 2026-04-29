@@ -1,58 +1,112 @@
 {
     "Ar36": {
-        "error": 0.00011953890369274936,
+        "error": 0.00021400198718707862,
         "error_type": "SEM",
         "filter_outliers_dict": {
             "filter_outliers": true,
             "iterations": 1,
-            "std_devs": 2
+            "std_devs": 3,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
         },
-        "fit": "linear",
-        "value": 0.013001118543225419
+        "fit": "parabolic",
+        "fn": 597,
+        "include_baseline_error": true,
+        "n": 600,
+        "outlier_excluded": [
+            562,
+            571,
+            47
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 0.01301967643600592
     },
     "Ar37": {
-        "error": 0.002224343393807174,
+        "error": 0.0024828347518019867,
         "error_type": "SEM",
         "filter_outliers_dict": {
             "filter_outliers": true,
             "iterations": 1,
-            "std_devs": 2
+            "std_devs": 3,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
         },
         "fit": "linear",
-        "value": 0.008426353955802348
+        "fn": 598,
+        "include_baseline_error": true,
+        "n": 600,
+        "outlier_excluded": [
+            18,
+            76
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 0.00699336619013484
     },
     "Ar38": {
-        "error": 0.0018689433373525772,
+        "error": 0.0020327297824606033,
         "error_type": "SEM",
         "filter_outliers_dict": {
             "filter_outliers": true,
             "iterations": 1,
-            "std_devs": 2
+            "std_devs": 3,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
         },
         "fit": "linear",
-        "value": 0.050390599460777966
+        "fn": 600,
+        "include_baseline_error": true,
+        "n": 600,
+        "outlier_excluded": [],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 0.05043813425406193
     },
     "Ar39": {
-        "error": 0.004210530980668376,
+        "error": 0.0046978189235175214,
         "error_type": "SEM",
         "filter_outliers_dict": {
             "filter_outliers": true,
             "iterations": 1,
-            "std_devs": 2
+            "std_devs": 3,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
         },
         "fit": "linear",
-        "value": 0.0807480509302883
+        "fn": 596,
+        "include_baseline_error": true,
+        "n": 600,
+        "outlier_excluded": [
+            472,
+            468,
+            198,
+            383
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 0.080719676288174
     },
     "Ar40": {
-        "error": 0.004536315764602226,
+        "error": 0.006554844856529585,
         "error_type": "SEM",
         "filter_outliers_dict": {
             "filter_outliers": true,
             "iterations": 1,
-            "std_devs": 2
+            "std_devs": 3,
+            "use_iqr_filtering": false,
+            "use_standard_deviation_filtering": false
         },
-        "fit": "linear",
-        "value": 1.9641124973496829
+        "fit": "parabolic",
+        "fn": 599,
+        "include_baseline_error": true,
+        "n": 600,
+        "outlier_excluded": [
+            313
+        ],
+        "reviewed": true,
+        "user_excluded": [],
+        "value": 1.8774263667948081
     },
     "Ar41": {
         "error": 0.0010331699803772562,
